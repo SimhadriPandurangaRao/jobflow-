@@ -1,0 +1,12 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build -w @jobflow/shared && npm run build -w @jobflow/web",
+  "outputDirectory": "apps/web/.next",
+  "installCommand": "npm install",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://jobflow-api.up.railway.app/api/:path*"
+    }
+  ]
+}
